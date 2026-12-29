@@ -181,5 +181,5 @@ These steps describe the finished app:
 ## Author
 
 **Yuvarajeshwari S**
-Electronics and Communication Engineering student, Sathyabama
+
 [LinkedIn](https://www.linkedin.com/in/yuvarajeshwari-s)
