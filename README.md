@@ -54,7 +54,8 @@ SkyCast Weather is an Android app for checking the current weather of a city. It
 
 **Package structure in Android Studio (during development)**
 
-![Package structure in Android Studio](docs/images/project-structure.png)
+![Package structure in Android Studio]<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0498ce0a-5cc1-49d9-95a8-b4096f66a99c" />
+
 
 <!-- When the app runs, save its screenshot as docs/images/home.png,
      then delete this comment's first and last lines to show it.
