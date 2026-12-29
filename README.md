@@ -1,6 +1,7 @@
 # SkyCast Weather
 
-![SkyCast Weather banner](docs/images/banner.png)
+![SkyCast Weather banner]<img width="352" height="797" alt="image" src="https://github.com/user-attachments/assets/a4d28750-58a0-43d5-ba77-5b5584e06e7d" />
+
 
 SkyCast Weather is an Android app for checking the current weather of a city. It is built with Kotlin and XML, and will get its live data from the OpenWeatherMap API.
 
