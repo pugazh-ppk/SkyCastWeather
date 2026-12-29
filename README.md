@@ -152,10 +152,10 @@ class MainActivity : AppCompatActivity() {
 
 ### Steps
 
-1. Clone the repository.`YUVARAJESHWARI S` 
+1. Clone the repository.`PUGAZHENTHI R` 
 
    ```bash
-   git clone https://github.com/YUVARAJESHWARI-S/SkyCastWeather.git
+   git clone https://github.com/pugazh-ppk/SkyCastWeather.git
    ```
 
 2. In Android Studio, click **File → Open** and choose the `SkyCastWeather` folder.
@@ -180,6 +180,6 @@ These steps describe the finished app:
 
 ## Author
 
-**Yuvarajeshwari S**
+**PUGAZHENTHI R**
 
-[LinkedIn](https://www.linkedin.com/in/yuvarajeshwari-s)
+
